@@ -88,8 +88,10 @@
       "threshold_pct": 2.0,
       "calibrated_probability": 0.187,
       "baseline_probability": 0.20600000000000002,
-      "outcome": null,
-      "outcome_matured_on": null
+      "outcome": 0,
+      "outcome_matured_on": "2026-12-03",
+      "brier": 0.034969,
+      "baseline_brier": 0.042436
     },
     {
       "market": "NQ",
@@ -99,6 +101,30 @@
       "threshold_pct": 3.0,
       "calibrated_probability": 0.17600000000000002,
       "baseline_probability": 0.195,
+      "outcome": 0,
+      "outcome_matured_on": "2026-12-03",
+      "brier": 0.030976,
+      "baseline_brier": 0.038025
+    },
+    {
+      "market": "ES",
+      "forecast_date": "2026-12-03",
+      "model_version": "mtm-calibrated-v1-2026-11-03",
+      "reference_close": 7386.5,
+      "threshold_pct": 2.0,
+      "calibrated_probability": 0.19,
+      "baseline_probability": 0.20600000000000002,
+      "outcome": null,
+      "outcome_matured_on": null
+    },
+    {
+      "market": "NQ",
+      "forecast_date": "2026-12-03",
+      "model_version": "mtm-calibrated-v1-2026-11-03",
+      "reference_close": 27356.0,
+      "threshold_pct": 3.0,
+      "calibrated_probability": 0.17600000000000002,
+      "baseline_probability": 0.196,
       "outcome": null,
       "outcome_matured_on": null
     }
