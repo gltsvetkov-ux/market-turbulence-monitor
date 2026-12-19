@@ -3,7 +3,6 @@ import json, math
 from datetime import datetime, timezone
 import numpy as np
 import pandas as pd
-import yfinance as yf
 
 def risk_model(close, symbol):
     """Expanding-window, strictly past-outcome conditional risk model.
@@ -155,6 +154,7 @@ def risk_model(close, symbol):
     return result
 
 def calc(symbol):
+    import yfinance as yf
     frame = yf.download(symbol, period="5y", interval="1d", auto_adjust=False, progress=False, threads=False)
     if frame.empty: raise RuntimeError("Empty history for "+symbol)
     close = frame["Close"]
